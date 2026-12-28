@@ -1,0 +1,87 @@
+@font-face{font-family:Syne;src:url(assets/Syne.ttf);font-weight:400 800}
+@font-face{font-family:Calistoga;src:url(assets/Calistoga.ttf)}
+*{box-sizing:border-box}
+html{scroll-padding-top:90px;background:#000;color:white;font:16px/1.5 Arial,sans-serif}
+body,figure{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+header,nav,.pager,.info,footer,#contact,#about,.reviews div,form div{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{position:sticky;top:0;z-index:4;background:black;padding:18px 6%}
+nav{gap:40px}
+h1,h2,h3{font:700 clamp(34px,4vw,56px)/1.1 Syne,sans-serif;margin:0}
+h1{font-size:clamp(34px,5vw,60px)}
+h3{font-size:26px}
+p{margin:1em 0}
+section{text-align:center;padding:5vw 3vw}
+.intro{background:repeating-radial-gradient(ellipse at 85% 0%,#0002 0 3px,#2223 4px 6px),radial-gradient(ellipse at 65% 20%,#393939,#090909 63%,#191919);padding-top:45px}
+.intro h1,#about h2{font-size:clamp(36px,6vw,75px)}
+.intro>p{margin:4px auto 18px}
+.cta,button{display:block;width:fit-content;background:white;color:black;border:0;border-radius:40px;padding:12px 28px;margin:auto;font:inherit;cursor:pointer}
+.cta:hover,button:hover{background:#ddd;text-decoration:none}
+#about{max-width:910px;margin:68px auto 0;text-align:left;font-size:15px}
+#about img{width:43%;height:450px;object-fit:cover}
+#about h2{margin-bottom:34px}
+.agency{font-family:Syne;border-bottom:8vw solid white}
+.agency h2{font-size:clamp(36px,5vw,66px)}
+.four,.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6vw;margin-top:24px}
+img,video{display:block;width:100%;object-fit:cover}
+.four video{aspect-ratio:295/497}
+.work{padding-bottom:32px}
+.intro~.work{padding-top:10px}
+.intro~.work h1{font:clamp(40px,5vw,64px) Calistoga,serif}
+.intro~.work p{font:17px/1.4 Georgia,serif}
+.work p{max-width:700px;margin:20px auto 45px;font-size:20px}
+.cards{gap:10px}
+.cards a{position:relative;overflow:hidden}
+.cards img{aspect-ratio:4/5;transition:transform .4s}
+.cards a:hover img{transform:scale(1.05)}
+.cards span,figcaption{position:absolute;bottom:0;left:0;width:100%;padding:45px 8px 16px;background:linear-gradient(transparent,#000d);font-size:18px}
+.team{padding-top:110px}
+.team>div:first-child{text-align:left;max-width:900px;margin:auto}
+.team p{max-width:660px;line-height:1.8}
+.team .four{padding:3% 5%;background:radial-gradient(ellipse,#303030,#080808)}
+figure{position:relative}
+figure img{aspect-ratio:287/323}
+small{display:block;font-size:14px}
+.reviews{border-block:1px solid #666}
+.reviews div{align-items:stretch;margin:60px auto 0}
+blockquote{flex:1;margin:0;padding:3vw;font:20px/1.5 Syne}
+blockquote small{margin-top:30px}
+#contact{text-align:left;justify-content:flex-start;gap:10vw;align-items:flex-start;padding:100px 4%;background:radial-gradient(ellipse at 25% 90%,#414967,#121a2b 42%,#08090e)}
+form{display:grid;gap:20px;width:min(100%,500px)}
+input,textarea{min-width:0;width:100%;font:inherit;border:0;border-radius:18px;background:white;color:black;padding:14px}
+input[type=checkbox]{width:auto}
+form button{margin:0}
+footer{border-top:1px solid #555;align-items:flex-start;padding:60px 3%;flex-wrap:wrap;overflow-wrap:anywhere}
+footer>div{min-width:0;max-width:100%}
+footer form{margin-top:32px;max-width:345px}
+.share,#copy{font-size:14px}
+#copy{display:inline;padding:5px 10px}
+.info{text-align:left;align-items:start;background:linear-gradient(140deg,#2a2a2a,#000);font-size:20px}
+.info>*{width:45%;overflow-wrap:anywhere}
+.info a{text-decoration:underline}
+.gallery{columns:3;column-gap:14px;padding-top:12px}
+.gallery>*{margin-bottom:14px;break-inside:avoid}
+.gallery img{cursor:zoom-in}
+.pager{padding:30px 4%}
+article{max-width:940px;padding:6vw;margin:auto;overflow-wrap:anywhere}
+dialog{background:black;border:0;padding:0}
+dialog img{max-height:84vh;object-fit:contain}
+dialog button{position:absolute;right:8px;top:8px;font-size:24px;padding:4px 14px}
+dialog::backdrop{background:#000d}
+@media(max-width:800px){
+header{flex-direction:column;padding:12px;gap:6px}
+nav{font-size:14px;gap:16px}
+section{padding:52px 5%}
+#about,.reviews div,#contact,footer,.info{flex-direction:column;gap:32px}
+#about img,.info>*{width:100%;height:auto}
+.four,.cards{grid-template-columns:1fr 1fr;gap:8px}
+.team .four{padding:0}
+figure img{aspect-ratio:3/4}
+figcaption,.cards span,small{font-size:13px}
+.gallery{columns:2}
+.reviews div{margin-top:24px}
+footer{padding:36px 5%}
+footer form{width:100%}
+}
+@media(max-width:500px){.gallery{columns:1}.cards{grid-template-columns:1fr}.cards span{font-size:19px}.info h1{font-size:32px}}
